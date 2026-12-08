@@ -9,15 +9,6 @@ description = "Noctalia Nvidia power limiter plugin"
 dependencies = ["nvidia-smi"]
 tags = ["nvidia","power","limiter"]
 
-[[setting]]
-key = "powerLimit"
-type = "integer"
-label_key = "settings.powerLimit.label"
-description_key = "settings.powerLimit.description"
-default = 260
-min = 100
-max = 290
-
 [[widget]]
 id = "widget"
 entry = "widget.luau"
@@ -26,7 +17,7 @@ entry = "widget.luau"
 id = "panel"
 entry = "panel.luau"
 placement = "attached"
-position = "center"
+open_near_click = true
 
 [[service]]
 id = "service"
