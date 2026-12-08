@@ -1,0 +1,33 @@
+id = "fluciotto/nvidia-power-limiter"
+name = "Nvidia Power Limiter"
+version = "1.0.0"
+plugin_api = 43
+author = "fluciotto"
+license = "MIT"
+icon = "gpu-usage"
+description = "Noctalia Nvidia power limiter plugin"
+dependencies = ["nvidia-smi"]
+tags = ["nvidia","power","limiter"]
+
+[[setting]]
+key = "powerLimit"
+type = "integer"
+label_key = "settings.powerLimit.label"
+description_key = "settings.powerLimit.description"
+default = 260
+min = 100
+max = 290
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+placement = "attached"
+position = "center"
+
+[[service]]
+id = "service"
+entry = "service.luau"
